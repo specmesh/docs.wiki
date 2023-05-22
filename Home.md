@@ -6,9 +6,9 @@ Guides:
 - [Apache Kafka Quick Start](https://github.com/specmesh/getting-started-apachekafka)
 - More coming
 
-**In 30 seconds.**
+# In 60 seconds
 
-Here is a simple SpecMesh API spec. When provision is executed, `Topics` will be provisioned for each app.id + channel - i.e. acme.lifestyle.onboarding._public.user_signed_up. In this case, the domain owner (app-id) is the only principle with ACL permissions to write to it, however, all principles can consume from the `_public` topic. ACLs are implied through the `_private`, `_protected`, `_public` convention. The structural requirement enforces clear topic and acl ownership (including schemas), but also means the ecosytem resources can not be mined to extract `storage` and `consumption` metrics for billing purposes.
+Here is a simple SpecMesh API spec. When the [`provision`](https://github.com/specmesh/specmesh-build/tree/main/cli/README.md) command is executed, a specified set of `topics` will be provisioned for each `app.id` + `channel` - i.e. `acme.lifestyle.onboarding._public.user_signed_up`. In this case, the domain owner (app-id) is the only principle with ACL permissions to write to it, however, all principles can consume from the `_public` topic. ACLs are implied through the `_private`, `_protected`, `_public` convention. The structural requirement enforces clear topic and acl ownership (including schemas), but also means the ecosytem resources can not be mined to extract `storage` and `consumption` metrics for billing purposes.
 ```yaml
 asyncapi: '2.5.0'
 id: 'urn:acme:lifestyle:onboarding'
