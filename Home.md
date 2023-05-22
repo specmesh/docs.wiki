@@ -54,7 +54,7 @@ channels:
         ]
 ```
 
-# Best Practice
+# Apache Kafka Best Practices enforced by SpecMesh
 SpecMesh enables the following best practices
 1. Topic structures that reflect ownership using Aggregate/AppId concepts
 1. Clearly named and configured topic properties (partitioning, replication retention etc)
