@@ -4,6 +4,7 @@ SpecMesh is an opinionated modelling layer over Apache Kafka resources that comb
 
 Guides:
 - [Apache Kafka Quick Start](https://github.com/specmesh/getting-started-apachekafka)
+- [AWS MSK Guide](https://github.com/specmesh/docs/wiki/Using-SpecMesh-with-AWS-MSK)
 - More coming
 
 # In 60 seconds
