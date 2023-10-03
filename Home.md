@@ -45,7 +45,7 @@ channels:
     publish:
       summary: Humans purchasing food - note - restricting access to other domain principles
       tags: [
-        name: "grant-access:.some.other.domain.root"
+        name: "grant-access:some.other.domain.root"
       ]
       message:
         name: Food Item
